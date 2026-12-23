@@ -296,6 +296,8 @@ def metricas_instante(pred: np.ndarray, real: np.ndarray, persistencia: np.ndarr
     c4.metric('Diferencia de GAT+Plus', f'{formato((mae_gat - mae_pers) / mae_pers * 100, 1)} %',
               help='(MAE de GAT+Plus − MAE de la persistencia) / MAE de la persistencia. '
                    'Negativo: GAT+Plus se equivoca menos.')
+    c4.caption('Difference at this hour only. Across the whole test period, the model\'s '
+               'error is 24.5% lower than persistence (figure from my thesis).')
 
 
 def controles_hora() -> int:
